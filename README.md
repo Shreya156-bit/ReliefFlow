@@ -1,4 +1,4 @@
-# ReliefFlow-AI Agent for disaster Relief Resource Allocation
+# ReliefFlow-AI Agent for Disaster Relief Resource Allocation
 ##Live Demo: [Open ReliefFlow](https://reliefflow-hu3x9xtarp2xaahgexe43z.streamlit.app/)
 
 ## 📌 About the Project
